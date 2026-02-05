@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+*.venv
+*.env
+
+# Pipenv
+Pipfile.lock
+
+# Django
+*.sqlite3
+/staticfiles/
+
+# VS Code
+.vscode/
+
+# Env files
+.env
